@@ -1,0 +1,12 @@
+name = "lingvo-worker"
+main = "src/index.ts"
+compatibility_date = "2024-10-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "TRANSLATION_CACHE"
+id = "0000000000000000000000000000000a"
+preview_id = "0000000000000000000000000000000b"
+
+[vars]
+GEMINI_MODEL = "gemini-2.0-flash"
